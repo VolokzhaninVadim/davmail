@@ -1,0 +1,8 @@
+services:
+  davmail:
+    image: ghcr.io/mguessan/davmail:latest
+    container_name: davmail-official
+    network_mode: host
+    environment:
+      - TZ=Europe/Moscow
+    restart: unless-stopped
